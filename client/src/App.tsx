@@ -1,14 +1,10 @@
-import { BrowserRouter, Routes, Route } from "react-router";
-import Home from "./components/Home";
+import { RouterProvider } from '@tanstack/react-router'
+import { useGame } from './context/gameContext'
+import { router } from './router'
 
 function App() {
-	return (
-		<BrowserRouter>
-			<Routes>
-				<Route path="/" element={<Home />} />
-			</Routes>
-		</BrowserRouter>
-	);
+	const game = useGame()
+	return <RouterProvider context={{ game }} router={router} />
 }
 
-export default App;
+export default App
