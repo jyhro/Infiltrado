@@ -19,7 +19,7 @@
 		"dotenv": "^17.4.2",
 		"express": "^5.2.1",
 		"helmet": "^8.2.0",
-		"morgan": "^1.11.0",
+		"morgan": "^1.12.1",
 		"shared": "workspace:*",
 		"socket.io": "^4.8.3",
 		"uuid": "^14.0.1"

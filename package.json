@@ -33,11 +33,11 @@
     "turbo"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.5.1",
+    "@biomejs/biome": "^2.6.11",
     "bun-types": "latest",
-    "turbo": "^2.6.3"
+    "turbo": "^2.11.17"
   },
   "peerDependencies": {
-    "typescript": "^5.8.3"
+    "typescript": "^5.9.3"
   }
 }
